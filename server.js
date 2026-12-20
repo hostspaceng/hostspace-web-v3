@@ -63,7 +63,7 @@ async function createServer() {
     }
   });
 
-  app.listen(5173);
+  app.listen(5173, "127.0.0.1");
 }
 
 createServer();
